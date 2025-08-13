@@ -1,0 +1,21 @@
+#card{
+    background-color: aquamarine;
+    width: 500px;
+    height: 200px;
+    padding: 100px 50px;
+    font-size: 80px;
+    border-radius: 1000%;
+    margin-top: 100px;
+    color: rgb(7, 194, 4);
+    box-shadow: 0 0 30px hsl(32, 86%, 41%);
+    font-family: 'Orbitron', sans-serif;
+    text-shadow: 0 0 10px rgb(24, 48, 231);
+    touch-action: manipulation;
+    
+    
+}body{
+background-color: rgb(14, 203, 171);
+background: radial-gradient(circle, #ea5a5e, #fad0c4);
+}H2{
+    padding: 20px 30px;
+}
